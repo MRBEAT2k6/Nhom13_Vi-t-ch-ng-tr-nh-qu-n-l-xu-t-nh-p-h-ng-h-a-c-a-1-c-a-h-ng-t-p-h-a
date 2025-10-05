@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="1">
+        <file>
+            <url>src/brother/market/Quan_Ly_Hang_Hoa.java</url>
+            <bookmark id="1">
+                <name/>
+                <line>488</line>
+                <key/>
+            </bookmark>
+        </file>
+    </editor-bookmarks>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/admin/OneDrive/Documents/BTL%20JAVA/Brother%20Market/src/brother/market/NhapHang.java</file>
+            <file>file:/C:/Users/admin/OneDrive/Documents/BTL%20JAVA/Brother%20Market/src/brother/market/XuatHang.java</file>
+            <file>file:/C:/Users/admin/OneDrive/Documents/BTL%20JAVA/Brother%20Market/src/brother/market/Kho_Hang.java</file>
+            <file>file:/C:/Users/admin/OneDrive/Documents/BTL%20JAVA/Brother%20Market/src/brother/market/Quan_Ly_Hang_Hoa.java</file>
+            <file>file:/C:/Users/admin/OneDrive/Documents/BTL%20JAVA/Brother%20Market/src/brother/market/HangHoa.java</file>
+            <file>file:/C:/Users/admin/OneDrive/Documents/BTL%20JAVA/Brother%20Market/src/brother/market/Account.java</file>
+            <file>file:/C:/Users/admin/OneDrive/Documents/BTL%20JAVA/Brother%20Market/src/brother/market/CTPhieuNhap.java</file>
+            <file>file:/C:/Users/admin/OneDrive/Documents/BTL%20JAVA/Brother%20Market/src/brother/market/AccountDAO.java</file>
+            <file>file:/C:/Users/admin/OneDrive/Documents/BTL%20JAVA/Brother%20Market/src/brother/market/DoGiaDung.java</file>
+            <file>file:/C:/Users/admin/OneDrive/Documents/BTL%20JAVA/Brother%20Market/src/brother/market/DatabaseConnection.java</file>
+            <file>file:/C:/Users/admin/OneDrive/Documents/BTL%20JAVA/Brother%20Market/src/brother/market/DoUong.java</file>
+            <file>file:/C:/Users/admin/OneDrive/Documents/BTL%20JAVA/Brother%20Market/src/brother/market/HangHoaDao.java</file>
+            <file>file:/C:/Users/admin/OneDrive/Documents/BTL%20JAVA/Brother%20Market/src/brother/market/KhoDAO.java</file>
+            <file>file:/C:/Users/admin/OneDrive/Documents/BTL%20JAVA/Brother%20Market/src/brother/market/KhoHang.java</file>
+            <file>file:/C:/Users/admin/OneDrive/Documents/BTL%20JAVA/Brother%20Market/src/brother/market/PhieuXuatDao.java</file>
+            <file>file:/C:/Users/admin/OneDrive/Documents/BTL%20JAVA/Brother%20Market/src/brother/market/PhieuNhapDao.java</file>
+            <file>file:/C:/Users/admin/OneDrive/Documents/BTL%20JAVA/Brother%20Market/src/brother/market/PhieuNhap.java</file>
+            <file>file:/C:/Users/admin/OneDrive/Documents/BTL%20JAVA/Brother%20Market/src/brother/market/ThucPham.java</file>
+            <file>file:/C:/Users/admin/OneDrive/Documents/BTL%20JAVA/Brother%20Market/src/brother/market/NhaCungCap.java</file>
+        </group>
+    </open-files>
+</project-private>
